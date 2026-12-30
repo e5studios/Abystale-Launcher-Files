@@ -1,4 +1,12 @@
 {
   "admin": null,
-  "users": []
+  "users": [
+    {
+      "active": true,
+      "createdAt": "2026-12-30T22:28:39.796Z",
+      "passwordHash": "b18f34f684f502335187ef6c20302916:ab531e068750b8c9dabbf0baa00f9b931f121dd9554324d7f6e2242b0619c8384c3a9e9d84f1116d9ecec404e046fe07f1436773a95a665ed485a463d6db2e55",
+      "role": "player",
+      "username": "ZekyDos"
+    }
+  ]
 }
