@@ -1,19 +1,19 @@
 {
   "instances": [
     {
-      "id": "Abystale-1.20.1",
-      "name": "Abystale",
-      "state": "embargo",
       "background": "https://raw.githubusercontent.com/e5studios/Abystale-Launcher-Files/main/backgrounds/Abystale-1_20_1.png",
       "embargo": {
+        "eventMessage": "",
+        "message": "",
         "preDownloadAt": "2026-12-07T16:00:00.000Z",
         "releaseAt": "2026-11-12T03:00:00.000Z",
-        "serverOpenAt": "2026-11-13T20:30:00.000Z",
-        "message": "",
         "releaseMessage": "",
-        "eventMessage": ""
+        "serverOpenAt": "2026-11-13T20:30:00.000Z"
       },
-      "panelImage": "https://raw.githubusercontent.com/e5studios/Abystale-Launcher-Files/main/backgrounds/Abystale-1_20_1.png"
+      "id": "Abystale-1.20.1",
+      "name": "Abystale",
+      "panelImage": "https://raw.githubusercontent.com/e5studios/Abystale-Launcher-Files/main/backgrounds/Abystale-1_20_1.png",
+      "state": "hidden"
     }
   ]
 }
