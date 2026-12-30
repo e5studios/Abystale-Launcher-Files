@@ -1,5 +1,10 @@
 {
-  "admin": null,
+  "admin": {
+    "active": true,
+    "createdAt": "2026-12-30T22:28:57.368Z",
+    "passwordHash": "efd9db9d2525a27d7093dff046f66d47:ca7f382c7fee621296d537b420b84057af484cfe3e1867bf5f2d7434cb855c4da38e45594be8b96832b5f0f934e21d65fff2c08d3c2040884b4b79dd7aaec19b",
+    "username": "ZekyWow"
+  },
   "users": [
     {
       "active": true,
