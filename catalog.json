@@ -5,10 +5,10 @@
       "embargo": {
         "eventMessage": "",
         "message": "",
-        "preDownloadAt": "2026-12-30T23:25:00.000Z",
-        "releaseAt": "2026-12-30T23:30:00.000Z",
+        "preDownloadAt": "2027-01-11T23:00:00.000Z",
+        "releaseAt": "2027-01-14T23:00:00.000Z",
         "releaseMessage": "",
-        "serverOpenAt": "2026-12-30T23:35:00.000Z"
+        "serverOpenAt": "2027-01-15T10:00:00.000Z"
       },
       "id": "Abystale-1.20.1",
       "name": "Abystale",
